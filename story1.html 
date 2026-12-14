@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اعماق مارگارت | DEMON FANG</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#050b18;
+  color:#e8f5ff;
+  font-family:Tahoma,Arial,sans-serif;
+  line-height:2;
+}
+header{
+  text-align:center;
+  padding:45px 15px;
+  background:linear-gradient(135deg,#07152d,#102e57,#06101f);
+  border-bottom:1px solid #168cff;
+}
+h1{color:#55caff;font-size:34px}
+header p{color:#b4d9f5}
+main{max-width:850px;margin:35px auto;padding:15px}
+.panel{
+  background:#0b1930;
+  border:1px solid #174b78;
+  border-radius:15px;
+  padding:22px;
+  margin-bottom:22px;
+}
+h2{color:#50caff}
+.episode{
+  display:block;
+  padding:15px;
+  margin:12px 0;
+  background:#102746;
+  border:1px solid #17639a;
+  border-radius:10px;
+  color:#fff;
+  text-decoration:none;
+}
+.episode:hover{background:#17416b}
+.coming{color:#829bb3}
+.back{
+  display:inline-block;
+  color:#65cfff;
+  text-decoration:none;
+  margin-top:15px;
+}
+footer{text-align:center;color:#7895b1;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>اعماق مارگارت</h1>
+  <p>نوشته‌ای از Demon Fang</p>
+  <p>DEMON FANG ARENAM</p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>درباره داستان</h2>
+    <p>
+      به دنیای اعماق مارگارت خوش آمدید.
+      این داستان در چند فصل روایت می‌شود و هر روز
+      یک قسمت تازه از آن منتشر خواهد شد.
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2>فصل اول</h2>
+    <p>قسمت‌های فصل اول را از اینجا بخوانید:</p>
+
+    <a class="episode" href="margaret-s1-e1.html">
+      قسمت اول: بازگشت ←
+    </a>
+
+    <div class="episode coming">
+      قسمت دوم: به‌زودی...
+    </div>
+
+    <div class="episode coming">
+      قسمت سوم: به‌زودی...
+    </div>
+  </section>
+
+  <a class="back" href="index.html">← بازگشت به صفحه اصلی</a>
+</main>
+
+<footer>
+  © DEMON FANG ARENAM
+</footer>
+
+</body>
+</html>
